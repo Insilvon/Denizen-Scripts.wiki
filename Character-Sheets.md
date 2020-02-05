@@ -1,5 +1,5 @@
 # Commands:
-## Key Command: /character | /c
+## Key Command: /character, /c
 ### Subcommands:
 **/c** - Open the Character Menu
 
@@ -24,3 +24,9 @@
 **/c skin add <URL>** - Adds the skin to your character's 'closet'. 
 
 **/c skin view** - Shows you all skins for this character.
+
+# Code Tags:
+
+**<proc[GetCharacterName].context[<player>]>** - Gets the true name of the character. Used for most systems.
+
+**<proc[GetCharacterYAML].context[<player>|<key>]>** - Fetches specific details about the character from the files.
